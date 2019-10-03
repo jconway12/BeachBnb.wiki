@@ -19,6 +19,8 @@
 | title       | string       | null: false  |
 | description | string       | null: false  |
 | price       | integer      | null: false  |
+| lat         | float        | null: false  |
+| long        | float        | null: false  |
 
 # Reservation
 
