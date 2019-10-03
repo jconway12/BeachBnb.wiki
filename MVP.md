@@ -7,11 +7,15 @@
 * Listings are connected to hosts and travelers
 * Have descriptions and homepages
 * Show available dates/ pricing
+* Location filters bnbs
 ## 4. Rentals (10/06/2019, 1 days)
 * Bnbs can be rented from hosts by travelers
 * Rentals cannot overlap dates
 * Rentals are listed on bnb showpage 
+* new reservation form on bnb showpage
+* available dats on bnb showpage
 ## 5. Homepage and Profiles (10/07/2019, 1 days)
+* New bnb form on host profile
 * Users have profiles detailing bnb stays and or bnb listings
 * Reviews are visible on profile when host logged in
 * Homepage displays popular bnbs, locations, and search
