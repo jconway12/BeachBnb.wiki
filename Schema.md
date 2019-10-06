@@ -14,7 +14,7 @@
 | __Columns__ | __DataType__ | __Details__  |
 |-------------|--------------|--------------|
 | id          | integer      | null: false  |
-| location_id | integer      | null: false  |
+| city        | string       | null: false  |
 | owner_id    | integer      | null: false  |
 | title       | string       | null: false  |
 | description | string       | null: false  |
@@ -31,16 +31,6 @@
 | traveler_id | integer      | null: false  |
 | start_date  | date         | null: false  |
 | end_date    | date         | null: false  |
-
-# Location
-
-| __Columns__ | __DataType__ | __Details__  |
-|-------------|--------------|--------------|
-| id          | integer      | null: false  |
-| city        | string       | null: false  |
-| country     | string       | null: false  |
-| lat         | float        | null: false  |
-| long        | float        | null: false  |
 
 # Review
 
